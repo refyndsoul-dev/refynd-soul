@@ -1,0 +1,6 @@
+{
+  "name": "Refynd Soul",
+  "description": "A curated 48-hour offline experience, 70 minutes from Munich. Friday 15:00 to Sunday 12:00. Reset. Reconnect. Rediscover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
